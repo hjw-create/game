@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a1423" />
+  <title>品红肉鸽 · Rogue</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.87.0/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <div class="brand">
+        <img src="./assets/hero.png" alt="" width="40" height="40" />
+        <div>
+          <h1>品红肉鸽</h1>
+          <p>统一 SD chibi 立绘 · 清房 · 下楼 · 选增益</p>
+        </div>
+      </div>
+      <div id="hud" class="hud">
+        <span id="hp">HP 5/5</span>
+        <span id="floor">B1</span>
+        <span id="gold">金 0</span>
+      </div>
+    </header>
+    <div id="game" class="game"></div>
+    <p class="hint">WASD / 方向键移动 · 靠近敌人自动攻击 · 清完进门</p>
+  </div>
+
+  <div id="pickOverlay" class="overlay hidden" hidden>
+    <div class="card">
+      <h2>选择增益</h2>
+      <p class="muted">本层清完，带一样下去</p>
+      <div id="pickChoices" class="choices"></div>
+    </div>
+  </div>
+
+  <div id="deadOverlay" class="overlay hidden" hidden>
+    <div class="card">
+      <h2>倒下了</h2>
+      <p id="deadMsg" class="muted"></p>
+      <button type="button" id="restartBtn" class="btn">再来一局</button>
+    </div>
+  </div>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
